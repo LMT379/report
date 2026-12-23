@@ -1,4 +1,4 @@
-这个文件夹可以整个复制走，不依赖 Cursor。
+
 
 用法：
 1. 双击 report.bat，选中 sitespeed 解压后的报告文件夹。
